@@ -1,0 +1,70 @@
+.quick-action-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.quick-action-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.quick-action-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  color: white;
+  margin-bottom: 16px;
+}
+
+.quick-action-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+  margin: 0 0 8px 0;
+}
+
+.quick-action-description {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 0 0 20px 0;
+  flex: 1;
+  line-height: 1.5;
+}
+
+.quick-action-button {
+  background-color: transparent;
+  color: #f59e0b;
+  border: 1px solid #f59e0b;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.quick-action-button:hover {
+  background-color: #f59e0b;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .quick-action-card {
+    padding: 20px;
+  }
+
+  .quick-action-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+  }
+}

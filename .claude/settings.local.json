@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tree:*)",
+      "Bash(npm install:*)",
+      "Bash(powershell -Command \"Remove-Item ''d:\\monitor_web\\src\\components\\dashboard'' -Recurse -Force -ErrorAction SilentlyContinue; New-Item -Path ''d:\\monitor_web\\src\\components\\dashboard'' -ItemType Directory -Force\")",
+      "Bash(npm run dev:*)",
+      "Bash(git config:*)",
+      "Bash(git remote set-url:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
